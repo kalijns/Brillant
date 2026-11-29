@@ -1,0 +1,7 @@
+node_modules
+dist
+public/stockfish
+*.log
+
+# réglages personnels de Claude Code
+.claude/settings.local.json

@@ -1,0 +1,2 @@
+# scripts lancés sous Linux (serveur) : fins de ligne Unix
+*.sh text eol=lf
