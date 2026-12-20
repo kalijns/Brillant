@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Publie Brillant sur https://www.chess.scoremind.fr : construit dist/, puis le copie dans
+# Publie Brillant sur https://www.bible.scoremind.fr : construit dist/, puis le copie dans
 # /srv/brillant sur le serveur, où Caddy (projet analyse-solfege) le sert tel quel.
 #   bash scripts/deploy.sh
 # Prérequis : l'alias SSH « vps-solfege » dans ~/.ssh/config.
@@ -12,7 +12,7 @@ cd "$(dirname "$0")/.."
 
 HOTE="${HOTE:-vps-solfege}"
 CIBLE=/srv/brillant
-URL=https://www.chess.scoremind.fr
+URL=https://www.bible.scoremind.fr
 
 npm run build
 
